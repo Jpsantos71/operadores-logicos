@@ -1,0 +1,7 @@
+Saldo_bloqueado=True
+
+# Com o not o valor da variavel fica inverso
+if not Saldo_bloqueado:
+    print("Saldo desbloqueado!")
+else:
+    print("Saldo bloqueado!")
