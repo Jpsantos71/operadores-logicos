@@ -1,0 +1,7 @@
+novo_cliente = True
+possui_cupom = True
+
+if novo_cliente or possui_cupom:
+    print("Voce possui um desconto especial em nossa loja")
+else:
+    print("Que pena! voce nao possui um desconto em nossa loja")
