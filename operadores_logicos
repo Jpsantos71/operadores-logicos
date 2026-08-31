@@ -1,0 +1,10 @@
+usuario_correto = "user1234"
+senha_correta = "senha1234"
+
+usuario_digitado = "user1234"
+senha_digitada = "senhabola"
+
+if usuario_digitado == usuario_correto and senha_digitada == senha_correta:
+   print("Login bem-sucedido!" "Seja Bem Vindo!")
+else:
+   print("Login mal-sucedido. Senha ou o usuario estao incorretos") 
